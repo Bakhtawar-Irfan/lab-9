@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #0077cc;
+}
+
+.news-item {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  padding: 15px;
+  max-width: 600px;
+}
+
+.news-item img {
+  width: 100%;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.news-item a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+.news-item a:hover {
+  text-decoration: underline;
+}
